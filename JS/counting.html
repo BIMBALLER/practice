@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abimbola Omoniyi - Developer Portfolio</title>
+    <link rel="stylesheet" href="counting.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">O.A<span>PortFolio.</span></a>
+            <div class="nav-links">
+                <a href="#stats">Stats</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <header class="hero">
+        <span class="badge">Frontend & Full-Stack Developer</span>
+        <h1>Building fast, modern <span class="gradient-text">web experiences.</span></h1>
+        <p class="hero-desc">
+            I craft responsive web applications with clean code and intuitive interfaces. Explore my live work directly below.
+        </p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View All Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+
+        <div class="hero-preview-wrapper">
+            <div class="browser-bar">
+                <div class="modal-dots">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                    <span class="modal-title">bimballerportfolio.netlify.app</span>
+                </div>
+                <a href="https://bimballerportfolio.netlify.app/" target="_blank" class="modal-visit-btn">Open Tab ↗</a>
+            </div>
+            <div class="browser-viewport">
+                <div id="heroLoader" class="iframe-loader">Loading live preview...</div>
+                <iframe src="https://bimballerportfolio.netlify.app/" onload="hideHeroLoader()"></iframe>
+            </div>
+        </div>
+    </header>
+
+    <section id="stats" class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">
+                    <span class="counter" data-target="25">0</span><span class="stat-suffix">+</span>
+                </div>
+                <p class="stat-label">Projects Completed</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">
+                    <span class="counter" data-target="14">0</span><span class="stat-suffix">+</span>
+                </div>
+                <p class="stat-label">Happy Clients</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">
+                    <span class="counter" data-target="3">0</span><span class="stat-suffix"> yrs</span>
+                </div>
+                <p class="stat-label">Experience</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">
+                    <span class="counter" data-target="99">0</span><span class="stat-suffix">%</span>
+                </div>
+                <p class="stat-label">Client Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="section-header">
+            <h2>Featured Projects</h2>
+            <p>Click "Live Preview" on any project to inspect it in a popup window.</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-content">
+                    <span class="project-tag">Web App</span>
+                    <h3>Bimballer Portfolio</h3>
+                    <p>My primary developer portfolio showcasing responsive interfaces and interactive web components.</p>
+                </div>
+                <div class="project-footer">
+                    <button class="preview-btn" onclick="openPreview('https://bimballerportfolio.netlify.app/', 'Bimballer Portfolio Preview')">
+                        👁️ Live Preview
+                    </button>
+                    <a href="https://bimballerportfolio.netlify.app/" target="_blank" class="external-link">Open in New Tab ↗</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <span class="project-tag">Logistics & Commerce</span>
+                    <h3>Onels Logistics</h3>
+                    <p>A logistics platform featuring responsive grid layouts and integrated communication channels.</p>
+                </div>
+                <div class="project-footer">
+                    <button class="preview-btn" onclick="openPreview('https://onels.netlify.app/', 'Onels Logistics Preview')">
+                        👁️ Live Preview
+                    </button>
+                    <a href="https://onels.netlify.app/" target="_blank" class="external-link">Open in New Tab ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <p>Ready to collaborate? Email me at <a href="mailto:abimbolaabdulmuizz@gmail.com">abimbolaabdulmuizz</a></p>
+    </footer>
+
+    <div id="previewModal" class="modal-overlay hidden">
+        <div class="modal-container">
+            <div class="modal-header">
+                <div class="modal-dots">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                    <span id="previewTitle" class="modal-title">Project Preview</span>
+                </div>
+                <div class="modal-actions">
+                    <a id="externalLink" href="#" target="_blank" class="modal-visit-btn">Visit Full Site ↗</a>
+                    <button onclick="closePreview()" class="modal-close-btn">×</button>
+                </div>
+            </div>
+            
+            <div class="modal-body">
+                <div id="iframeLoader" class="iframe-loader">Loading project preview...</div>
+                <iframe id="previewFrame" src="" onload="hideModalLoader()"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="counting.js"></script>
+</body>
+</html>

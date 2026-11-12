@@ -1,6 +1,4 @@
-// =============================================
 // LESSON 4: FUNCTIONS
-// =============================================
 
 // 1. Simple Function with Parameter
 function sayHello() {
