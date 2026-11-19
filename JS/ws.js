@@ -1,11 +1,16 @@
 function giveAdvice() {
-    // Get values from input
-    const temperature = Number(document.getElementById("tempInput").value);
+    const tempInput = document.getElementById("tempInput").value;
     const isRaining = document.getElementById("rainCheck").checked;
     const hasUmbrella = document.getElementById("umbrellaCheck").checked;
-    
     const result = document.getElementById("result");
     
+    // Check if input is empty or not a valid number
+    if (tempInput.trim() === "" || isNaN(tempInput)) {
+        result.innerHTML = "❌ Please enter a valid temperature.";
+        return;
+    }
+
+    const temperature = Number(tempInput);
     let message = "";
 
     // Main conditionals
@@ -27,14 +32,8 @@ function giveAdvice() {
     else if (temperature >= 10 && temperature < 20) {
         message = `🧥 It's cool (${temperature}°C). Wear a light jacket.`;
     } 
-    else if (temperature < 10) {
-        message = `❄️ It's cold (${temperature}°C)! Wear warm clothes.`;
-    } 
     else {
-        message = "❌ Please enter a valid temperature.";
+        message = `❄️ It's cold (${temperature}°C)! Wear warm clothes.`;
     }
-
-    // Final output
     result.innerHTML = message;
 }
-8

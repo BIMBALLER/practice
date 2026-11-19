@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Arrays & Loops</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="loop.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-content">
+      <h1>JS Arrays & Loops</h1>
+
+      <div class="search-box">
+        <div class="input-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+          <input type="text" id="searchInput" placeholder="Search arrays, loops, methods..." />
+        </div>
+
+        <select id="categorySelect">
+          <option value="all">All Topics</option>
+          <option value="array">Arrays</option>
+          <option value="loop">Loops</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>How Arrays & Loops Work in JavaScript</h2>
+      <p>Learn how to store lists of data in arrays and repeat actions efficiently using loops.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <p id="noResults" class="no-results" style="display: none;">No matching content found.</p>
+
+    <section class="topic-section">
+      <h3 class="section-title reveal">1. JavaScript Arrays</h3>
+
+      <div class="card-grid">
+        <article class="card reveal" data-category="array">
+          <span class="tag">Array Basics</span>
+          <h4>What is an Array?</h4>
+          <p>An array is a single variable used to store an ordered list of multiple values. Each item has a numeric index starting at <strong>0</strong>.</p>
+          <pre><code>const fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits[0]); // "Apple"
+console.log(fruits.length); // 3</code></pre>
+        </article>
+
+        <article class="card reveal" data-category="array">
+          <span class="tag">Array Methods</span>
+          <h4>push() and pop()</h4>
+          <p><code>push()</code> adds a new item to the end of an array, while <code>pop()</code> removes the last item.</p>
+          <pre><code>const colors = ["Red", "Blue"];
+colors.push("Green"); // ["Red", "Blue", "Green"]
+colors.pop();         // ["Red", "Blue"]</code></pre>
+        </article>
+
+        <article class="card reveal" data-category="array">
+          <span class="tag">Array Methods</span>
+          <h4>shift() and unshift()</h4>
+          <p><code>unshift()</code> adds an item to the start of an array, and <code>shift()</code> removes the first item.</p>
+          <pre><code>const nums = [2, 3];
+nums.unshift(1); // [1, 2, 3]
+nums.shift();    // [2, 3]</code></pre>
+        </article>
+
+        <article class="card reveal" data-category="array">
+          <span class="tag">Array Methods</span>
+          <h4>map() and filter()</h4>
+          <p><code>map()</code> transforms every item into a new array. <code>filter()</code> keeps only items that pass a condition.</p>
+          <pre><code>const scores = [50, 80, 95];
+const doubled = scores.map(n => n * 2);
+const passed = scores.filter(n => n >= 70);</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic-section">
+      <h3 class="section-title reveal">2. JavaScript Loops</h3>
+
+      <div class="card-grid">
+        <article class="card reveal" data-category="loop">
+          <span class="tag loop-tag">For Loop</span>
+          <h4>Standard for Loop</h4>
+          <p>Repeats a block of code a specific number of times using a counter variable (<code>i</code>).</p>
+          <pre><code>const items = ["HTML", "CSS", "JS"];
+
+for (let i = 0; i < items.length; i++) {
+  console.log(items[i]);
+}</code></pre>
+        </article>
+
+        <article class="card reveal" data-category="loop">
+          <span class="tag loop-tag">For...of Loop</span>
+          <h4>for...of Loop</h4>
+          <p>A cleaner way to loop directly over every value inside an array without needing an index counter.</p>
+          <pre><code>const cities = ["Lagos", "Abuja", "Ilorin"];
+
+for (const city of cities) {
+  console.log(city);
+}</code></pre>
+        </article>
+
+        <article class="card reveal" data-category="loop">
+          <span class="tag loop-tag">While Loop</span>
+          <h4>while Loop</h4>
+          <p>Continues running as long as a specified condition evaluates to <strong>true</strong>.</p>
+          <pre><code>let count = 1;
+
+while (count <= 3) {
+  console.log("Count: " + count);
+  count++;
+}</code></pre>
+        </article>
+
+        <article class="card reveal" data-category="loop">
+          <span class="tag loop-tag">forEach Method</span>
+          <h4>Array forEach()</h4>
+          <p>Executes a provided function once for each element in an array in order.</p>
+          <pre><code>const names = ["Ayo", "Bola", "Tunde"];
+
+names.forEach(function(name) {
+  console.log("Hello " + name);
+});</code></pre>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Simple HTML, CSS & JavaScript Guide</p>
+  </footer>
+
+  <script src="loop.js"></script>
+</body>
+</html>
